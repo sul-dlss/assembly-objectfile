@@ -9,7 +9,4 @@ workflows:
       - ruby-rails/test-gem:
           name: test
           context: dlss
-          before-test:
-            - run:
-                name: Install exiftool
-                command: curl -L http://cpanmin.us | perl - --sudo Image::ExifTool
+          install-exiftool: true
